@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#dde3eb;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+
+/*estos son los estilos de los header*/
+
+header{
+    background-color:#bbcbe2;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 35px;
+}
+
+header img{
+    width: 10%;
+    
+}
+header nav ul{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    padding-right: 15px;
+}
+
+header nav ul li a{
+    color: rgb(34, 34, 92);
+    text-decoration: none;
+    font-size:25px ;
+}
+
+/*estas son las clases que me dan estilo al fondo de cada boton del navegador*/
+
+.inicio_a{
+    background-color:rgb(222, 217, 217) ;
+}
+
+.productos_a{
+    background-color:rgb(222, 217, 217) ;
+}
+
+.contacto_a{
+    background-color:rgb(222, 217, 217) ;
+}
+
+
+/*estilos para el main de pagina Productos tamaño mobile*/
+
+.productos {
+    height: 81vh;
+    display: grid;
+    grid-template-columns: 1fr ;
+    grid-template-rows:repeat(3, 25%) ;
+    gap: 2.5rem;
+    padding: 1.5rem;
+    align-content: center;
+}
+
+
+
+main .productos-caja, main .productos-señuelos, main .productos-redes, main .productos-campings, main .productos-excursiones{
+    display: none;
+}
+
+main .tabla-caña, main .tabla-reel{
+    display: none;
+}
+
+.productos div img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+/* Estilos de tablet de pagina Productos */
+
+@media screen and (min-width: 600px){
+    .productos {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows:repeat(2, 40%) ;
+    }
+     .productos-caña{
+        grid-column: 1/3;
+    }
+}
+
+/*estos son los estilos de desktop de pagina Productos*/
+
+@media screen and (min-width: 1024px){
+
+    .productos{
+        grid-template-columns:repeat(3, 1fr) ;
+        grid-template-rows:30% 30% 30% ;
+        grid-template-areas: 
+        "img1 img2 img2"
+        "img3 img4 img5"
+        "img6 img7 img8"
+        ;
+    }
+    
+    main .productos-caja, main .productos-señuelos, main .productos-redes, main .productos-campings, main .productos-excursiones{
+    display: block;
+    }
+
+    .productos-texto{
+        grid-area: img1;
+    }
+
+    .productos-campings{
+        grid-area: img2; 
+    }
+
+    .productos-reel{
+        grid-area: img3;
+    }
+
+    .productos-caña{
+        grid-area: img4;
+    }
+
+    .productos-señuelos{
+        grid-area: img5;
+    }
+
+    .productos-caja{
+        grid-area: img6;
+    }
+
+    .productos-excursiones{
+        grid-area: img7;
+    }
+
+    .productos-redes{
+        grid-area: img8;
+    }
+
+}
+
+ /* estilos pagina Inicio */
+ 
+.main-index {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+main .imagen{
+    display: flex;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+}
+
+main .texto{
+    text-align: center;
+    
+}
+
+main .texto h1{
+    color:green;
+}
+
+main h1,main p{
+    color:rgb(34, 34, 92);
+}
+
+/*estilos del footer */
+
+footer{
+    background-color:#bbcbe2 ;
+    text-align: center;
+    margin-top: 5%;
+    padding: 20px;
+}
+
+footer p{
+    color:rgb(34, 34, 92) ;
+}
